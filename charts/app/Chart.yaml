@@ -1,0 +1,6 @@
+apiVersion: v2
+name: app
+description: Static CKAD prep site (nginx), NGINX ingress, Cloudflare fronted
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

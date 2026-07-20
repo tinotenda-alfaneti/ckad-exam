@@ -1,0 +1,17 @@
+replicaCount: 1
+
+image:
+  repository: ""   # e.g. tinorodney/ckad-exam
+  tag: ""          # e.g. latest/SHA
+  pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  host: ckad.atarnet.org
+  tls:
+    secretName: tls-atarnet
+
+resources: {}

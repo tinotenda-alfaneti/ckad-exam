@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CKAD Prep — Certified Kubernetes Application Developer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">☸</span>
+    <span class="brand-text">CKAD Prep</span>
+  </div>
+  <nav class="topnav" id="topnav">
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/resources" data-nav="resources">Resources</a>
+  </nav>
+  <button class="theme-toggle" id="themeToggle" title="Toggle light/dark theme" aria-label="Toggle theme">◐</button>
+</header>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <!-- populated by app.js with domain list + mini progress -->
+  </aside>
+
+  <main class="content" id="content">
+    <!-- populated by app.js -->
+  </main>
+</div>
+
+<footer class="footer">
+  Built for self-study. Content references the official
+  <a href="https://kubernetes.io/docs/home/" target="_blank" rel="noopener">Kubernetes documentation</a>
+  and the CNCF CKAD curriculum. Not affiliated with the Linux Foundation or CNCF.
+</footer>
+
+<script src="data/domain-1-design-build.js"></script>
+<script src="data/domain-2-deployment.js"></script>
+<script src="data/domain-3-observability.js"></script>
+<script src="data/domain-4-environment-config-security.js"></script>
+<script src="data/domain-5-services-networking.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
